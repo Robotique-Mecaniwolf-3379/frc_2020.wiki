@@ -63,7 +63,6 @@ Voir [[Home#Utiliser_Git_avec_TortoiseGit|ci-dessous]] sur l'utilisation de Tort
 ** <tt>http://www.sketchup.com/learn/videos/58</tt>
 
 * Des modèles prêts à utiliser sont disponibles dans '''3D Warehouse'''
-** <tt>https://3dwarehouse.sketchup.com/?hl=en</tt>
 
 == Utiliser Git avec TortoiseGit ==
 
@@ -76,7 +75,7 @@ Pour les sujets qui ne sont pas encore traités dans cette page Wiki, voici la d
 * Dans Windows Explorer, naviguer dans un répertoire de travail.
 * Clique-droit sur le dossier et choisir Git clone...
 * Entrer le lien vers le dépôt:
-** <tt>https://github.com/Robotique-3975-ESJM/plan_local.git</tt>
+** <tt>https://github.com/Robotique-Mecaniwolf-3379/frc_2020</tt>
 
 == Utiliser Git sur la ligne de commande ==
 
